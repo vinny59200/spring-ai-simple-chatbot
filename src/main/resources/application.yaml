@@ -1,0 +1,21 @@
+spring:
+  application:
+    name: simple chatbot with open router
+  ai:
+    openai:
+      api-key: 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
+      base-url: https://openrouter.ai/api
+
+      # optional: you can also use openai.chat.base-url / openai.chat.api-key overrides if you prefer
+      chat:
+        options:
+          # Pick any OpenRouter model slug you have access to:
+          # examples: openai/gpt-4o-mini, anthropic/claude-3.5-sonnet, google/gemini-1.5-pro, etc.
+          model: openai/gpt-4o-mini
+          temperature: 0.8
+
+          # Optional OpenRouter attribution headers (recommended but not required)
+          http-headers:
+            HTTP-Referer: "https://your-site.example"
+            X-Title: "spring-ai-openrouter-demo"
+
