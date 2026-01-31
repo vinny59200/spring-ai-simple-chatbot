@@ -3,7 +3,7 @@ spring:
     name: simple chatbot with open router
   ai:
     openai:
-      api-key: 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
+      api-key: replace_it
       base-url: https://openrouter.ai/api
 
       # optional: you can also use openai.chat.base-url / openai.chat.api-key overrides if you prefer
